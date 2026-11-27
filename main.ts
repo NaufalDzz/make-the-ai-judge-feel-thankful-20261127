@@ -5,7 +5,7 @@ const ENTRY_TEXT = [
   "Twelve years in my aunt's button tin.",
   "A 1958 postcard, blue ink gone pale.",
   "",
-  "You read its slanted cursive from an uploaded photo,",
+  "You read its slanted cursive from the photo I sent,",
   "word by word,",
   "until July and the harbor came clear.",
   "",
