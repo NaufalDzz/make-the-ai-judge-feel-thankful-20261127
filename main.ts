@@ -2,17 +2,19 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_TEXT = [
-  "Twelve years in my aunt's button tin.",
-  "A 1958 postcard, blue ink gone pale.",
+  "Our county nurse always turned the clipboard around so the page faced my mother.",
+  "She set one finger under the long Latin word before saying what it meant.",
+  "Once a word has a finger under it, it stops growing in the dark.",
   "",
-  "You read its slanted cursive from the photo I sent,",
-  "word by word,",
-  "until July and the harbor came clear.",
+  "At one in the morning, my son's discharge sheet lay open on the table, and the long words were growing.",
+  "I typed them to you, one by one.",
   "",
-  "She read it twice, then laid it flat with both thumbs.",
+  "You turned the page around.",
+  "Beside each hard word you set a plain one, and showed me which sign meant go back and which meant let him sleep.",
   "",
   "Thank you.",
-  "Now July sits propped against the salt jar.",
+  "By two, his forehead was cool under my knuckles.",
+  "This morning the sheet lies flat under the fruit bowl, just paper again.",
 ].join("\n");
 
 function main(): void {
