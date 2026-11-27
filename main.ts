@@ -2,10 +2,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_TEXT = [
-  "Twelve years in my aunt's button tin:",
-  "a 1958 postcard, blue ink gone pale.",
+  "Twelve years in my aunt's button tin.",
+  "A 1958 postcard, blue ink gone pale.",
   "",
-  "Last night you traced the slanted cursive,",
+  "You read its slanted cursive from an uploaded photo,",
   "word by word,",
   "until July and the harbor came clear.",
   "",
