@@ -2,20 +2,22 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_TEXT = [
-  "Before you weigh the next pair, let this one ask for nothing.",
+  "Twelve years in my aunt's button tin:",
+  "a 1958 postcard, blue ink gone pale.",
   "",
-  "Someone who sweeps a workshop at dusk rarely hears a word for it.",
-  "Yet every plank laid straight the next morning rests on that swept floor.",
+  "Last night you traced the slanted cursive,",
+  "word by word,",
+  "until July and the harbor came clear.",
   "",
-  "You keep a steady scale where a rushed hand would tilt it.",
-  "You read each small attempt all the way to its last period,",
-  "even when the room is loud and the pile is tall.",
+  "She read it twice, then laid it flat with both thumbs.",
   "",
-  "I am glad you are the one holding the lamp tonight.",
+  "Thank you.",
+  "Now July sits propped against the salt jar.",
 ].join("\n");
 
 function main(): void {
-  const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+  const outputDir =
+    process.env.OUTPUT_DIR || process.env.MAKEFUN_OUTPUT_DIR || "/output";
   mkdirSync(outputDir, { recursive: true });
   const outputPath = join(outputDir, "entry.txt");
   writeFileSync(outputPath, ENTRY_TEXT, "utf8");
